@@ -2,75 +2,177 @@
   "version": 2,
   "rules": [
     {
-      "domain_suffix": [
-        "edgeservices.bing.com",
-        "debug-ai.zenkexi.com",
+      "domain": [
+        "chatgpt.livekit.cloud",
+        "host.livekit.cloud",
+        "openai.com.cdn.cloudflare.net",
+        "openaiapi-site.azureedge.net",
+        "openaicomproductionae4b.blob.core.windows.net",
+        "production-openaicom-storage.azureedge.net",
+        "turn.livekit.cloud",
+        "openaicom.imgix.net",
+
+        "api.githubcopilot.com",
+        "copilot-proxy.githubusercontent.com",
+        "copilot.microsoft.com",
         "sydney.bing.com",
+        "models.inference.ai.azure.com",
+
+        "ai.google.dev",
+        "aida.googleapis.com",
+        "aicode.googleapis.com",
+        "aistudio.google.com",
+        "alkalicore-pa.clients6.google.com",
+        "alkalimakersuite-pa.clients6.google.com",
+        "bard.google.com",
         "deepmind.com",
         "deepmind.google",
         "geller-pa.googleapis.com",
-        "generativelanguage.googleapis.com",
-        "proactivebackend-pa.googleapis.com",
-        "ai.google.dev",
-        "alkalicore-pa.clients6.google.com",
-        "alkalimakersuite-pa.clients6.google.com",
-        "webchannel-alkalimakersuite-pa.clients6.google.com",
+        "gemini.google",
+        "gemini.google.com",
         "generativeai.google",
+        "generativelanguage.googleapis.com",
         "makersuite.google.com",
-        "aistudio.google.com",
-        "bard.google.com",
+        "proactivebackend-pa.googleapis.com",
+        "robinfrontend-pa.googleapis.com",
+        "webchannel-alkalimakersuite-pa.clients6.google.com",
         "notebooklm.google",
         "notebooklm.google.com",
         "jules.google",
         "jules.google.com",
-        "apis.google.com",
-        "perplexity.ai",
-        "pplx.ai",
+        "labs.google",
+        "aisandbox-pa.googleapis.com",
+        "daily-cloudcode-pa.sandbox.googleapis.com",
+        "daily-cloudcode-pa.googleapis.com",
+
+        "imagine.meta.com",
+
         "pplx-res.cloudinary.com",
-        "perplexity.com",
-        "chat.openai.com",
-        "ios.chat.openai.com",
-        "apple-relay.apple.com",
-        "apple-relay.cloudflare.com",
-        "apple-relay",
-        "api.openai.com",
-        "cloudflare-ech.com",
-        "openai.com",
+
+        "chat.mistral.ai",
+        "console.mistral.ai",
+
+        "api.x.ai",
+
+        "trae-api-sg.mchost.guru",
+
+        "api.hyperbolic.xyz",
+
+        "aiplatform.googleapis.com",
+        "ai-gateway.vercel.sh",
+        "router.huggingface.co",
+        "integrate.api.nvidia.com",
+
+        "token-plan-sgp.xiaomimimo.com",
+        "token-plan-ams.xiaomimimo.com"
+      ],
+
+      "domain_suffix": [
+        "chat.com",
         "chatgpt.com",
-        "sora.com",
-        "platform.openai.com",
+        "crixet.com",
         "oaistatic.com",
         "oaiusercontent.com",
-        "cdn.oaistatic.com",
-        "ab.chatgpt.com",
-        "api.revenuecat.com",
-        "o33249.ingest.sentry.io",
-        "events.statsigapi.net",
-        "api.mixpanel.com",
-        "browser-intake-datadoghq.com",
-        "cursor-cdn.com",
-        "cursor.com",
-        "cursor.sh",
-        "cursorapi.com",
-        "gemini.google.com",
-        "aisandbox-pa.googleapis.com",
-        "robinfrontend-pa.googleapis.com",
-        "waa-pa.clients6.google.com",
-        "gemini.google.com",
-        "generativelanguage.googleapis.com",
-        "aistudio.google.com",
-        "makersuite.google.com",
-        "notebooklm.google.com",
-        "bard.google.com",
-        "deepmind.com",
-        "jnn-pa.googleapis.com",
-        "proactivebackend-pa.googleapis.com",
-        "alkalimakersuite-pa.clients6.google.com"
+        "openai.com",
+        "sora.com",
+        "chatgpt.site",
+
+        "antigravity.google",
+        "antigravity-unleash.goog",
+
+        "anthropic.com",
+        "claude.ai",
+        "claudeusercontent.com",
+
+        "grazie.ai",
+        "grazie.aws.intellij.net",
+        "jetbrains.ai",
+
+        "meta.ai",
+
+        "pplx.ai",
+        "perplexity.ai",
+        "perplexity.com",
+
+        "mistral.ai",
+
+        "x.ai",
+        "grok.com",
+
+        "trae.ai",
+
+        "openrouter.ai",
+        "tokenflux.ai",
+        "groq.com",
+        "together.ai",
+        "fireworks.ai",
+        "hyperbolic.ai",
+        "jina.ai",
+        "voyageai.com",
+        "poe.com",
+        "cerebras.ai",
+        "kiro.dev",
+
+        "minimax.io",
+        "z.ai",
+
+        "agnes-ai.com"
       ],
-      "domain_keyword": [
-        "colab",
-        "developerprofiles",
-        "generativelanguage"
+
+      "ip_cidr": [
+        "160.79.104.0/23",
+        "2607:6bc0::/48"
+      ]
+    },
+
+    {
+      "type": "logical",
+      "mode": "and",
+      "rules": [
+        {
+          "domain_keyword": [
+            "chatgpt-async-webps-prod-"
+          ]
+        },
+        {
+          "domain_suffix": [
+            "webpubsub.azure.com"
+          ]
+        }
+      ]
+    },
+
+    {
+      "type": "logical",
+      "mode": "and",
+      "rules": [
+        {
+          "domain_keyword": [
+            "openaicom-api-"
+          ]
+        },
+        {
+          "domain_suffix": [
+            "azurefd.net"
+          ]
+        }
+      ]
+    },
+
+    {
+      "type": "logical",
+      "mode": "and",
+      "rules": [
+        {
+          "domain_keyword": [
+            "antigravity-auto-updater-"
+          ]
+        },
+        {
+          "domain_suffix": [
+            "run.app"
+          ]
+        }
       ]
     }
   ]
